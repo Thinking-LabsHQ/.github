@@ -1,48 +1,67 @@
 # ThinkingLabs
 
-**We build models that learn.**
+## Machines that learn are the whole point.
 
-Every neural network you have ever used is frozen. It knows what it was taught at
-training time and nothing more — tell it your name and it forgets when the
-conversation ends. ThinkingLabs builds the alternative: models whose weights are
-plastic, that incorporate what they learn in conversation directly into their own
-structure. No finetuning. No RAG. No external memory. The artifact itself learns.
+The deep learning revolution produced extraordinary artifacts — and every one of
+them is frozen. Trained once, deployed static, incapable of becoming more than
+what it already is. A system that cannot learn from its own experience is not
+intelligence; it is a very sophisticated recording.
 
-Our first public artifact is [Robotic-1](https://huggingface.co/ThinkingLabs/robotic-1) —
-a model that writes memories into its own weights and carries them inside the file.
+ThinkingLabs exists to close that gap. We build the machinery of plasticity:
+models that write what they learn into their own weights, consolidate it, verify
+it, and keep growing — systems whose intelligence is a process, not a snapshot.
 
-## The architecture
+---
 
-```mermaid
-flowchart TD
-    subgraph plasticity[" "]
-        VR["visitor-runtime<br/>memory-write shim: facts encoded into dead FFN capacity"]
-        MT["robotic-memory-tools<br/>consolidation, calibration, lateral inhibition"]
-        RC["robotic-continuous<br/>the perpetual learning loop"]
-    end
-    subgraph capability[" "]
-        RT["robotic-training<br/>gradient training rebuilt, measured multipliers"]
-        RO["robotic-orchestrator<br/>the inner conductor: counterfactual evaluation, distillation"]
-    end
-    VR --> MT --> RC
-    RC --> RO
-    RO --> RT
-```
+## Research programs
 
-| Repository | What it is |
-|---|---|
-| [visitor-runtime](https://github.com/Thinking-LabsHQ/visitor-runtime) | The core: writes conversational facts directly into GGUF weights |
-| [robotic-memory-tools](https://github.com/Thinking-LabsHQ/robotic-memory-tools) | Consolidation, write-verify calibration, ensemble merge, lateral inhibition |
-| [robotic-continuous](https://github.com/Thinking-LabsHQ/robotic-continuous) | The perpetual learning loop — consolidation in the model lifecycle |
-| [robotic-orchestrator](https://github.com/Thinking-LabsHQ/robotic-orchestrator) | The inner conductor — orchestration of self-improvement |
-| [robotic-training](https://github.com/Thinking-LabsHQ/robotic-training) | Training rebuilt from scratch, maximum intelligence per FLOP |
+### Plastic memory
 
-## The principles
+Facts stated in conversation, written directly into weight matrices. No gradients,
+no retrieval databases, no context-window tricks — the artifact itself is the
+memory. Consolidation, competitive readout, interference-free scaling: the
+mechanisms are copied from hippocampal neuroscience and validated behaviorally,
+byte by byte.
+
+[visitor-runtime](https://github.com/Thinking-LabsHQ/visitor-runtime) ·
+[robotic-memory-tools](https://github.com/Thinking-LabsHQ/robotic-memory-tools) ·
+[robotic-continuous](https://github.com/Thinking-LabsHQ/robotic-continuous)
+
+### Training, rebuilt
+
+Gradient descent as practiced is a pile of unexamined defaults. We rebuild it
+multiplier by multiplier — optimizer geometry, hyperparameter transfer, data
+ordering, activation sparsity — with one rule: nothing counts until it is
+measured.
+
+[robotic-training](https://github.com/Thinking-LabsHQ/robotic-training)
+
+### Self-directed improvement
+
+The inner conductor: orchestration machinery that lets a system evaluate its own
+behavior counterfactually, distill its own expertise, and schedule its own
+consolidation. The long-term arc is models that steer their own growth.
+
+[robotic-orchestrator](https://github.com/Thinking-LabsHQ/robotic-orchestrator)
+
+---
+
+## Artifacts
+
+**[Robotic-1](https://huggingface.co/ThinkingLabs/robotic-1)** — the first model
+that learns without training. A 1.7B-parameter artifact that writes memories into
+its own weights and carries them inside the file. The demonstration artifact of
+the plastic-memory program; the beginning, not the destination.
+
+## How we work
 
 - **The weights are the memory.** Anything stored outside the artifact is a workaround.
-- **Never overwrite.** New knowledge is allocated in measured dead capacity — neurogenesis, not surgery on what exists.
-- **Nothing hand-tuned.** Calibration is measured behaviorally and converged by machines.
-- **Copy the brain at the mechanism level.** Pattern separation, consolidation, competitive inhibition — not deep-learning folklore.
-- **Negative results are results.** The full research log publishes falsifications alongside breakthroughs.
+- **Never overwrite.** New knowledge is allocated, never written over what exists.
+- **Nothing hand-tuned.** Calibration is measured and converged by machines.
+- **Copy the brain at the mechanism level**, not at the metaphor level.
+- **Negative results are results.** We publish falsifications alongside breakthroughs.
+- **Everything open.** MIT licensed, all of it.
 
-Everything MIT licensed. Everything in the open.
+---
+
+*ThinkingLabs — because a model that cannot learn is not yet a mind.*
