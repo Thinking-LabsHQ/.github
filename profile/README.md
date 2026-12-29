@@ -36,6 +36,15 @@ measured.
 
 [robotic-training](https://github.com/Thinking-LabsHQ/robotic-training)
 
+### Self-modifying artifacts
+
+A model that learns should carry its learning machinery inside itself. RGF is
+a model artifact format — derived from GGUF — where the artifact embeds its own
+write machinery as WebAssembly and modifies its own weights through a guarded
+host API. One file, portable to any conforming runner.
+
+[rgf-format](https://github.com/Thinking-LabsHQ/rgf-format)
+
 ### Self-directed improvement
 
 The inner conductor: orchestration machinery that lets a system evaluate its own
